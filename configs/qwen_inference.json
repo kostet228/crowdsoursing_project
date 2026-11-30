@@ -1,0 +1,15 @@
+{
+  "qwen3_vl_2b": {
+    "name": "qwen3_vl_2b",
+    "backend": "qwen",
+    "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "prompt": "Identify all adult butterflies and adult moths visible in the image, including daytime and nighttime species. Ignore caterpillars, pupae, other insects, shadows and depictions. Use one tight bounding box per individual, enclosing all visible wings, body, antennae and legs. If an animal is partly hidden or cut off by the image edge, enclose only the parts you can see. Output only a JSON list with one object per animal, in the form [{\"bbox_format\":\"xyxy\",\"box\":[x_min,y_min,x_max,y_max]}]. Use coordinates normalized to 0–1000 on each axis relative to the entire image. If no adult butterfly or moth is visible, output []. Omit explanations and Markdown.",
+    "min_pixels": 65536,
+    "max_pixels": 1048576,
+    "max_new_tokens": 2048,
+    "load_in_4bit": false,
+    "nms_iou": 0.5,
+    "seed": 42
+  }
+}

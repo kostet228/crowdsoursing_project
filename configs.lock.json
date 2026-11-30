@@ -1,0 +1,34 @@
+{
+  "dino": {
+    "family": "dino",
+    "repo": "IDEA-Research/grounding-dino-tiny",
+    "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "prompt": "butterfly.",
+    "confidence": 0.35,
+    "text_threshold": 0.25,
+    "nms_iou": 0.55,
+    "weight_dtype": "float32"
+  },
+  "dino_higher_threshold": {
+    "inherits": "dino",
+    "confidence": 0.45
+  },
+  "owlv2": {
+    "family": "owlv2",
+    "repo": "google/owlv2-base-patch16-ensemble",
+    "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+    "prompt": "a photo of a butterfly",
+    "confidence": 0.1,
+    "nms_iou": 0.55,
+    "weight_dtype": "float32"
+  },
+  "qwen": {
+    "family": "qwen",
+    "repo": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "prompt": "Locate every adult butterfly in the image. Return only a JSON array of objects with bbox_2d set to [x_min, y_min, x_max, y_max], using integer coordinates normalized from 0 to 1000. Draw a separate tight box around the visible parts of each butterfly. Exclude moths, other insects, caterpillars, pupae, and shadows. Return [] if there are no adult butterflies.",
+    "max_edge": 768,
+    "max_new_tokens": 256,
+    "weight_dtype": "float16"
+  }
+}

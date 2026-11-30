@@ -1,0 +1,11 @@
+{
+  "qwen_presence_prompt": {
+    "family": "qwen",
+    "repo": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "prompt": "Detect only adult butterflies. A photograph may contain zero, one, or multiple adult butterflies. Check for a real, recognizable adult butterfly before drawing a box. If the image contains only leaves, flowers, other background, moths, other insects, caterpillars, pupae, or shadows, return []. Do not mistake leaf shapes or surface patterns for butterflies. For each distinct visible adult butterfly give exactly one tight rectangle around its visible parts. Reply with one compact JSON array only: each object has just the key bbox_2d and a value [x_min,y_min,x_max,y_max]. Use integer coordinates normalized from 0 to 1000. Use [] when no adult butterfly is visible. Do not use Markdown fences, labels, or explanations.",
+    "max_edge": 768,
+    "max_new_tokens": 256,
+    "weight_dtype": "float16"
+  }
+}

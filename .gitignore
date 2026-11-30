@@ -1,0 +1,11 @@
+.venv*/
+.tools/
+__pycache__/
+.inspection/
+.DS_Store
+/data/
+/output/
+/results/
+/tmp/
+/participant4_results.zip
+/Краткий_отчёт.md

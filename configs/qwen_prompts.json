@@ -1,0 +1,47 @@
+{
+  "qwen_full_extent": {
+    "family": "qwen",
+    "repo": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "prompt": "Locate every adult butterfly in the image. Return only a JSON array of objects with bbox_2d set to [x_min, y_min, x_max, y_max], using integer coordinates normalized from 0 to 1000. Draw a separate tight box around the visible parts of each butterfly. Exclude moths, other insects, caterpillars, pupae, and shadows. Return [] if there are no adult butterflies. Each box must tightly enclose the entire visible silhouette of its butterfly, including the body and every visible wing tip. Match its exact leftmost, topmost, rightmost, and bottommost visible points. Do not give separate boxes to wings of the same individual.",
+    "max_edge": 768,
+    "max_new_tokens": 256,
+    "weight_dtype": "float16"
+  },
+  "qwen_visual_evidence": {
+    "family": "qwen",
+    "repo": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "prompt": "Locate every adult butterfly in the image. Return only a JSON array of objects with bbox_2d set to [x_min, y_min, x_max, y_max], using integer coordinates normalized from 0 to 1000. Draw a separate tight box around the visible parts of each butterfly. Exclude moths, other insects, caterpillars, pupae, and shadows. Return [] if there are no adult butterflies. There may be no butterfly at all. Draw a box only when an actual butterfly is visually identifiable. A leaf, wing-like leaf contour, flower, rock, or surface pattern alone is not a butterfly. A partially hidden but identifiable butterfly still counts.",
+    "max_edge": 768,
+    "max_new_tokens": 256,
+    "weight_dtype": "float16"
+  },
+  "qwen_small_instances": {
+    "family": "qwen",
+    "repo": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "prompt": "Locate every adult butterfly in the image. Return only a JSON array of objects with bbox_2d set to [x_min, y_min, x_max, y_max], using integer coordinates normalized from 0 to 1000. Draw a separate tight box around the visible parts of each butterfly. Exclude moths, other insects, caterpillars, pupae, and shadows. Return [] if there are no adult butterflies. Check the whole image, including the background, corners, and edges, for small or partly occluded adults. Give each distinct adult exactly one box; neighbouring or touching individuals must stay separate. Do not add boxes for detached wing-like details.",
+    "max_edge": 768,
+    "max_new_tokens": 256,
+    "weight_dtype": "float16"
+  },
+  "qwen_grounding": {
+    "family": "qwen",
+    "repo": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "prompt": "Find all adult butterflies in the image. An unmistakable visible part of a butterfly counts. Return one tight rectangle per individual around its visible body and wings. Ignore moths, other insects, leaf or flower patterns, and shadows. Output only a JSON list of objects with key bbox_2d and four integer corner coordinates [x_min,y_min,x_max,y_max], each normalized to 0–1000. Return [] if there is no butterfly. Do not repeat a box.",
+    "max_edge": 768,
+    "max_new_tokens": 256,
+    "weight_dtype": "float16"
+  },
+  "qwen_zh": {
+    "family": "qwen",
+    "repo": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "prompt": "检测图中每一只可见的成年蝴蝶。只框出真实的成年蝴蝶，排除蛾、其他昆虫、幼虫、蛹、影子、叶片、花瓣和类似翅膀的纹理。每只蝴蝶只画一个紧贴其可见身体及全部可见翅膀的框；被遮挡但可以辨认的蝴蝶也要框出，重叠的不同个体分别标注。仅输出 JSON 数组，每个对象只包含 bbox_2d，值为 [x_min,y_min,x_max,y_max] 四个整数，坐标归一化到 0 至 1000。没有成年蝴蝶时输出 []。不要输出解释。",
+    "max_edge": 768,
+    "max_new_tokens": 256,
+    "weight_dtype": "float16"
+  }
+}
